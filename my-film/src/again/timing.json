@@ -1,0 +1,18 @@
+{
+  "fps": 30,
+  "total": 300,
+  "bed": 0,
+  "clock": 66,
+  "pushups": 93,
+  "run": 129,
+  "hit": 174,
+  "title": 207,
+  "whisper": 24,
+  "clockFlip": 6,
+  "clockSlam": 18,
+  "repLength": 12,
+  "stepLength": 8,
+  "impact": 14,
+  "typeStart": 6,
+  "typeEvery": 4
+}
